@@ -2,7 +2,7 @@
    GitHub Pages 在国内下载很慢，所以大文件走 jsDelivr CDN（同样来自这个公开仓库），
    失败时回退到 GitHub Pages 同源文件。首次加载传输量从约 54 MB 降到约 17 MB。 */
 const GZ_FILES = new Set(['index.js', 'index.wasm', 'index.side.wasm', 'index.pck']);
-const CDN_BASE = 'https://fastly.jsdelivr.net/gh/xlg0722/pool-strike-web@8f876591af134c497ca88031c32ee12d56e786dc/';
+const CDN_BASE = 'https://fastly.jsdelivr.net/gh/xlg0722/pool-strike-web@f51a57827560e546584a721b334f29380ce64f2f/';
 const MIME_TYPES = {
 	'.wasm': 'application/wasm',
 	'.pck': 'application/octet-stream',
