@@ -115,7 +115,7 @@ window.__assetGate = (function () {
 	if (!('serviceWorker' in navigator) || !secure) {
 		return Promise.resolve();
 	}
-	return navigator.serviceWorker.register('sw.js?v=4').then(function () {
+	return navigator.serviceWorker.register('sw.js?v=5').then(function () {
 		return navigator.serviceWorker.ready;
 	}).then(function () {
 		if (navigator.serviceWorker.controller) {
